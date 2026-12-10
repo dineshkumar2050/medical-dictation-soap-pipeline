@@ -101,7 +101,7 @@ The system prompt in [`soap_pipeline/soap.py`](soap_pipeline/soap.py):
 * **Bans invention:** only facts that are stated; empty lists when something is not mentioned; doses, units and laterality kept exactly as dictated.
 * **Uses a one-shot example**, the knee case from the brief, to fix the concise clinical style and standard abbreviations.
 * **Fine-grained schema:** Subjective is split into CC/HPI/PMH/meds/allergies/social/family/ROS, and Objective into vitals/exam/diagnostics. This guides the model's classification.
-* **Two passes, draft then self-review:** the model drafts the note, then audits the draft against the transcript with a checklist covering missing facts, wrong section, unsupported qualifiers and demographics. On the sample, the review pass fixed the patient's sex (the draft said "male" although she had a C-section) and tightened the exam wording. The draft is kept in `_meta.draft` for comparison.
+* **Two passes, draft then self-review:** the model drafts the note, then audits the draft against the transcript with a checklist covering missing facts, wrong section, unsupported qualifiers and demographics. On the sample, the review pass fixed the patient's sex (the draft said "male" although she had a C-section). The draft is kept in `_meta.draft` for comparison.
 
 ## Bonus: Subjective/Objective logic check
 
@@ -126,10 +126,11 @@ Every change is written to `outputs/validation_report.json` and appended to the 
 * **Missed opening question.** In the full-file run, the clinician's 4-word opening question ("What brings you in?") is not in the transcript. It is transcribed when the first 45 s are processed alone. This is a Whisper chunk-boundary effect; diarization or a GPU `large-v3` run would address it.
 * **No speaker labels.** Without diarization, attribution relies on the LLM reading the dialogue. In production I would add `pyannote` diarization.
 * **Recall of the 7B model.** I reviewed the final note against the transcript by hand.
-  * **Missed:** relieving factors (rest, ibuprofen and an OTC topical helped), full ROM, no medial-elbow / forearm / biceps tenderness, painless pronation/supination, "otherwise healthy", immunizations up to date, no smoking or marijuana, no sick contacts or travel, and the plan's "no imaging needed (no trauma, low fracture concern)".
+  * **Missed:** relieving factors (rest, ibuprofen and an OTC topical helped), full ROM, no medial-elbow tenderness, no redness or swelling on inspection, "otherwise healthy", immunizations up to date, no smoking or marijuana, no sick contacts or travel, and the plan's "no imaging needed (no trauma, low fracture concern)".
   * **Added:** the qualifier "mild" for the lateral tenderness was not dictated.
   * **Fixes:** a larger local model (Qwen2.5-14B/32B or Llama 3.1 70B on a GPU), or a section-by-section extraction pass, would close most of these gaps. The schema and validator stay the same.
-* **Runtime.** The numbers are from a 2-core CPU with no GPU (ASR ~6.7 min, LLM ~11 min for both passes). On an Apple Silicon Mac with Metal, both steps are several times faster.
+* **Memory.** Whisper and the 7B LLM are never resident at the same time: transcription runs in a short-lived child process (`transcribe_isolated`), so the full pipeline also runs on a 7 GB machine. In testing, a single-process run was OOM-killed.
+* **Runtime.** The numbers are from a 2-core CPU with no GPU (ASR ~6.7 min, LLM ~13 min for both passes). On an Apple Silicon Mac with Metal, both steps are several times faster.
 
 ## Scaling the pipeline
 

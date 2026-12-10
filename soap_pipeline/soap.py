@@ -186,7 +186,7 @@ class LLMConfig:
     # llama.cpp: a Hugging Face GGUF repo + file pattern (downloaded once, then cached)
     hf_repo: str = "bartowski/Qwen2.5-7B-Instruct-GGUF"
     hf_file: str = "Qwen2.5-7B-Instruct-Q4_K_M.gguf"
-    n_ctx: int = 16384
+    n_ctx: int = 8192  # transcript (~2.5k tokens) + draft + review prompt fit with headroom
     n_threads: int | None = None
     # ollama
     ollama_model: str = "qwen2.5:7b-instruct"

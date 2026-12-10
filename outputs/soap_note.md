@@ -19,14 +19,14 @@
 - Pain is not affecting daily tasks but becoming an issue at work
 
 **Past medical history:**
-- C-section 17 years ago
+- C-section for son 17 years ago
 
 **Medications:**
 - Tylenol
 - Advil
 
 **Allergies:**
-- No allergies
+- No known allergies
 
 **Social history:**
 - Drinks a glass of wine once a week
@@ -54,11 +54,10 @@
 **Physical exam:**
 - Mild tenderness to palpation over the lateral aspect of the right elbow
 - Pain with wrist extension and flexion with the elbow in full extension
-- No pain with elbow flexion or shoulder movements
+- No pain with bicep palpation
+- No warmth in the area
 - No skin changes or deformities
-- No redness or swelling
-- No warmth on palpation
-- No misalignment or asymmetry compared to the left elbow
+- No pain with shoulder adduction or pronation/supination
 
 ## A - Assessment
 
@@ -66,11 +65,11 @@
 
 ## P - Plan
 
-- Activity modifications to avoid repetitive strain
-- Use of a compression sleeve
-- Continue taking Tylenol or NSAIDs for pain
-- Physical therapy to increase mobility and strength
-- Apply ice for pain and swelling
+- Activity modifications
+- Compression sleeve
+- Tylenol or NSAIDs for pain
+- Physical therapy for mobility and strength
+- Ice for pain and swelling
 - Expected resolution in 6 months to 2 years
 
 ---

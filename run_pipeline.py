@@ -15,7 +15,7 @@ from pathlib import Path
 
 from soap_pipeline.render import to_markdown
 from soap_pipeline.soap import LLMConfig, generate_soap, save_json
-from soap_pipeline.transcribe import Transcript, transcribe
+from soap_pipeline.transcribe import Transcript, transcribe_isolated
 from soap_pipeline.validate import validate_soap
 
 
@@ -41,7 +41,7 @@ def main() -> None:
         print(f"[A] loaded transcript from {seg_file}")
     else:
         print(f"[A] transcribing {args.audio} with faster-whisper {args.whisper_model} ...")
-        transcript = transcribe(args.audio, model_size=args.whisper_model, device=args.device)
+        transcript = transcribe_isolated(args.audio, model_size=args.whisper_model, device=args.device)
         transcript.save(out)
         print(f"[A] {transcript.audio_seconds:.0f}s audio in {transcript.processing_seconds:.0f}s, "
               f"{len(transcript.low_confidence_segments())} low-confidence segments")

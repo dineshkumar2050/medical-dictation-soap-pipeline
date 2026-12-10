@@ -19,6 +19,7 @@ Accuracy levers for medical terminology
 
 from __future__ import annotations
 
+import gc
 import json
 import time
 from dataclasses import asdict, dataclass, field
@@ -121,9 +122,26 @@ def transcribe(
         )
         for s in segments  # generator: decoding happens here
     ]
+    del model, segments
+    gc.collect()
     return Transcript(
         model=model_size,
         audio_seconds=round(duration_seconds(audio), 2),
         processing_seconds=round(time.time() - t0, 1),
         segments=segs,
     )
+
+
+def transcribe_isolated(audio_path: str | Path, **kwargs) -> Transcript:
+    """Run `transcribe` in a short-lived child process.
+
+    The native Whisper runtime does not hand its memory back to the OS when the model
+    is deleted, so loading the 7B LLM afterwards in the same process can run out of
+    memory on smaller machines (it was OOM-killed on a 7 GB box during testing).
+    A child process returns all of that memory when it exits.
+    """
+    import multiprocessing as mp
+    from concurrent.futures import ProcessPoolExecutor
+
+    with ProcessPoolExecutor(max_workers=1, mp_context=mp.get_context("spawn")) as pool:
+        return pool.submit(transcribe, str(audio_path), **kwargs).result()
