@@ -1,0 +1,9 @@
+# Part A - local speech-to-text
+faster-whisper>=1.1
+numpy>=1.26
+# Part B - local LLM (pick one backend; llama.cpp is the default)
+llama-cpp-python>=0.3.0      # on Apple Silicon: CMAKE_ARGS="-DGGML_METAL=on" pip install llama-cpp-python
+huggingface_hub>=0.25        # downloads the GGUF model once
+# Notebook + tests
+jupyter
+pytest

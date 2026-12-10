@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.pytest_cache/
+# The sample dictation was shared privately by the reviewer: keep it out of the public repo.
+data/*.mp3
+data/*.wav
+data/*.m4a

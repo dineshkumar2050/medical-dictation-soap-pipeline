@@ -1,0 +1,1016 @@
+{
+  "model": "medium.en",
+  "audio_seconds": 825.02,
+  "processing_seconds": 402.8,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.26,
+      "text": "Hi, I've had this pain on the outside of my right elbow now. I first started noticing it several months ago but recently it's just been more painful.",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0.378
+    },
+    {
+      "start": 17.26,
+      "end": 29.83,
+      "text": "Okay, so you said several months ago. Did anything happen several months ago? Was there any sort of trigger, trauma, anything like that to that area?",
+      "avg_logprob": -0.194,
+      "no_speech_prob": 0.378
+    },
+    {
+      "start": 29.83,
+      "end": 49.95,
+      "text": "No, there wasn't any trauma or any triggers that I noticed. I was just feeling it a bit more at the end of work. Yeah, I was just feeling the pain a bit more at the end of work.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 49.95,
+      "end": 56.14,
+      "text": "Okay, does anything make it better or worse, the pain?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.156
+    },
+    {
+      "start": 56.14,
+      "end": 79.46,
+      "text": "Yeah, really if I'm just resting the elbow, it makes it better and I've tried things like ibuprofen, which has helped with the pain. I'll do that for helping get through work sometimes if the pain is bad enough.",
+      "avg_logprob": -0.117,
+      "no_speech_prob": 0.462
+    },
+    {
+      "start": 79.46,
+      "end": 90.45,
+      "text": "Right, okay. And if you were to describe the quality of the pain, is it sharp, throbby, achy?",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.723
+    },
+    {
+      "start": 90.45,
+      "end": 104.41,
+      "text": "It's achy and then sometimes depending on the movement it can be sharp as well.",
+      "avg_logprob": -0.145,
+      "no_speech_prob": 0.723
+    },
+    {
+      "start": 104.41,
+      "end": 114.1,
+      "text": "It can be sharp? Okay. And what sorts of movements make it worse?",
+      "avg_logprob": -0.193,
+      "no_speech_prob": 0.403
+    },
+    {
+      "start": 114.1,
+      "end": 136.52,
+      "text": "So, really it's mostly movements at my wrist. If I'm bending my wrist down, I can feel it or if I'm having to pick things up or hold heavy objects at work, I do a lot of repetitive things at work on a line.",
+      "avg_logprob": -0.129,
+      "no_speech_prob": 0.695
+    },
+    {
+      "start": 136.52,
+      "end": 146.51,
+      "text": "Okay, okay. And one to ten, ten being the worst pain you've ever felt, how bad is this pain?",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.859
+    },
+    {
+      "start": 146.51,
+      "end": 150.63,
+      "text": "It is about a four.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.859
+    },
+    {
+      "start": 150.63,
+      "end": 156.7,
+      "text": "About a four, okay. And have you ever experienced this type of pain before?",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.859
+    },
+    {
+      "start": 156.7,
+      "end": 159.88,
+      "text": "No, I haven't.",
+      "avg_logprob": -0.12,
+      "no_speech_prob": 0.859
+    },
+    {
+      "start": 159.88,
+      "end": 170.17,
+      "text": "No, okay. And do you feel like your pain is getting worse over the past several months or is it the same, getting better?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.796
+    },
+    {
+      "start": 170.17,
+      "end": 172.52,
+      "text": "It's been getting worse.",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.796
+    },
+    {
+      "start": 172.52,
+      "end": 180.71,
+      "text": "It's been getting worse, okay. Have you tried any topical ointments or anything like that for it?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.796
+    },
+    {
+      "start": 180.71,
+      "end": 194.26,
+      "text": "I did. I tried some stuff that you can get at the drugstore and it did help take the edge off a little bit.",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.816
+    },
+    {
+      "start": 194.26,
+      "end": 204.83,
+      "text": "Okay. All right. And are you still able to move that arm, your right arm, as well as your hand?",
+      "avg_logprob": -0.092,
+      "no_speech_prob": 0.816
+    },
+    {
+      "start": 204.83,
+      "end": 212.25,
+      "text": "I am, yeah. I have full range of motion of both the elbow and hand.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.374
+    },
+    {
+      "start": 212.25,
+      "end": 217.44,
+      "text": "Okay. And it's not like preventing you from doing everyday tasks?",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.374
+    },
+    {
+      "start": 217.44,
+      "end": 230.44,
+      "text": "No, I've been able to manage so far at work, but it is starting to become an issue with my job.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.374
+    },
+    {
+      "start": 230.44,
+      "end": 239.44,
+      "text": "Okay. All right. And then do you have any sorts of aches or pains in any other joint or muscle groups?",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 239.44,
+      "end": 245.3,
+      "text": "No, it's just right there on the outside of my right elbow.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 245.3,
+      "end": 253.3,
+      "text": "And it's really annoying because I'm right-handed as well, so yeah, it's causing problems there.",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 253.3,
+      "end": 259.36,
+      "text": "Right. And is the pain radiating upwards or downwards?",
+      "avg_logprob": -0.085,
+      "no_speech_prob": 0.231
+    },
+    {
+      "start": 259.36,
+      "end": 264.36,
+      "text": "No, I kind of just feel it right over that one spot.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 264.36,
+      "end": 268.36,
+      "text": "Okay. Any numbness or tingling in that arm?",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 268.36,
+      "end": 272.45,
+      "text": "No, no numbness or tingling.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 272.45,
+      "end": 281.6,
+      "text": "Yeah. Okay. And then how about like your arm feeling like it's cold?",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 281.6,
+      "end": 286.62,
+      "text": "No, I haven't had anything like that.",
+      "avg_logprob": -0.071,
+      "no_speech_prob": 0.123
+    },
+    {
+      "start": 286.62,
+      "end": 294.84,
+      "text": "Okay. All right. And then otherwise, do you have any other symptoms?",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 294.84,
+      "end": 298.84,
+      "text": "No, it's just been elbow pain.",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 298.84,
+      "end": 302.22,
+      "text": "Okay. So no weight loss?",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 302.22,
+      "end": 305.22,
+      "text": "No, my weight's been stable over these last few months.",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 305.22,
+      "end": 308.48,
+      "text": "Okay. Fevers or chills?",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 308.48,
+      "end": 310.48,
+      "text": "No, I haven't had any fevers or chills.",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 310.48,
+      "end": 313.9,
+      "text": "Okay. Any fatigue?",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 313.9,
+      "end": 315.9,
+      "text": "No, my energy's been good.",
+      "avg_logprob": -0.059,
+      "no_speech_prob": 0.574
+    },
+    {
+      "start": 315.9,
+      "end": 321.3,
+      "text": "Okay. How about rashes?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 321.3,
+      "end": 323.3,
+      "text": "No rashes.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 323.3,
+      "end": 328.72,
+      "text": "Okay. Changes to your senses like vision, hearing, smell or taste?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 328.72,
+      "end": 330.72,
+      "text": "No changes there.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 330.72,
+      "end": 334.01,
+      "text": "Okay. Any coughing, shortness of breath or wheezing?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 334.01,
+      "end": 335.01,
+      "text": "No.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 335.01,
+      "end": 341.01,
+      "text": "Okay. Chest pain, any heart palpitations or dizziness?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 341.01,
+      "end": 343.01,
+      "text": "Nothing like that.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 343.01,
+      "end": 345.01,
+      "text": "Okay. Changes to your bowel movements?",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 345.01,
+      "end": 347.01,
+      "text": "No.",
+      "avg_logprob": -0.073,
+      "no_speech_prob": 0.02
+    },
+    {
+      "start": 347.01,
+      "end": 349.36,
+      "text": "No nausea or vomiting?",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 349.36,
+      "end": 351.36,
+      "text": "No, I haven't had any nausea or vomiting.",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 351.36,
+      "end": 353.36,
+      "text": "Okay. Changes to your urine?",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 353.36,
+      "end": 356.71,
+      "text": "No, I haven't had any urinary symptoms.",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 356.71,
+      "end": 360.71,
+      "text": "Okay. Memory loss or confusion?",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 360.71,
+      "end": 361.74,
+      "text": "No.",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 361.74,
+      "end": 370.87,
+      "text": "Okay. So if you look at that right elbow, do you notice any redness or swelling?",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 370.87,
+      "end": 374.47,
+      "text": "No, I don't.",
+      "avg_logprob": -0.053,
+      "no_speech_prob": 0.008
+    },
+    {
+      "start": 374.47,
+      "end": 381.47,
+      "text": "No. Okay. Does it seem misaligned or asymmetrical compared to your other elbow?",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.414
+    },
+    {
+      "start": 381.47,
+      "end": 385.46,
+      "text": "No, it looks the same.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.414
+    },
+    {
+      "start": 385.46,
+      "end": 390.46,
+      "text": "Looks the same? Okay. So no skin changes or deformities there?",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.414
+    },
+    {
+      "start": 390.46,
+      "end": 392.07,
+      "text": "No.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.414
+    },
+    {
+      "start": 392.07,
+      "end": 394.07,
+      "text": "No. Okay.",
+      "avg_logprob": -0.135,
+      "no_speech_prob": 0.414
+    },
+    {
+      "start": 394.07,
+      "end": 407.51,
+      "text": "All right. And now I'm going to get you to just palpate that lateral aspect of that elbow.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.518
+    },
+    {
+      "start": 407.51,
+      "end": 412.63,
+      "text": "And you let me know if you feel pain when you push on that.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.518
+    },
+    {
+      "start": 412.63,
+      "end": 417.63,
+      "text": "There is pain at the lateral elbow.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.518
+    },
+    {
+      "start": 417.63,
+      "end": 422.62,
+      "text": "How about the medial aspect?",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.518
+    },
+    {
+      "start": 422.62,
+      "end": 423.62,
+      "text": "No pain.",
+      "avg_logprob": -0.147,
+      "no_speech_prob": 0.518
+    },
+    {
+      "start": 423.62,
+      "end": 431.2,
+      "text": "No pain? Okay. And how about when you palpate your forearm and your biceps?",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 431.2,
+      "end": 433.2,
+      "text": "No pain.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 433.2,
+      "end": 440.42,
+      "text": "Okay. All right. And then do you feel like it's hot, that area?",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 440.42,
+      "end": 441.42,
+      "text": "No.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 441.42,
+      "end": 453.02,
+      "text": "No? Okay. Now I am going to get you to extend your wrist.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 453.02,
+      "end": 454.02,
+      "text": "Okay.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.301
+    },
+    {
+      "start": 454.02,
+      "end": 458.02,
+      "text": "And then keep your elbow in full extension as well?",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 458.02,
+      "end": 459.02,
+      "text": "Mm-hmm.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 459.02,
+      "end": 462.2,
+      "text": "Does that hurt?",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 462.2,
+      "end": 464.2,
+      "text": "It does, yeah.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 464.2,
+      "end": 475.82,
+      "text": "Yeah? Okay. How about when you flex your wrist with the elbow still in full extension?",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 475.82,
+      "end": 478.82,
+      "text": "It does, yeah. That hurts as well.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 478.82,
+      "end": 484.2,
+      "text": "Okay. How about when you flex your elbow?",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 484.2,
+      "end": 487.2,
+      "text": "No. That doesn't cause any pain.",
+      "avg_logprob": -0.078,
+      "no_speech_prob": 0.16
+    },
+    {
+      "start": 487.2,
+      "end": 491.26,
+      "text": "Okay. How about when you extend your shoulder all the way up?",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 491.26,
+      "end": 495.9,
+      "text": "No, nothing there. That feels fine.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 495.9,
+      "end": 501.18,
+      "text": "Okay. And then flexing your, or sorry, adducting your shoulder?",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 501.18,
+      "end": 502.18,
+      "text": "That feels normal.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 502.18,
+      "end": 512.42,
+      "text": "All right. And then how about when you pronate and supinate your forearms?",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 512.42,
+      "end": 517.89,
+      "text": "Pronation.",
+      "avg_logprob": -0.105,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 517.89,
+      "end": 525.89,
+      "text": "So like twist your arm inwards so that your palm is facing the floor?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 525.89,
+      "end": 533.63,
+      "text": "No, that doesn't really cause any pain, pronation and supination.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 533.63,
+      "end": 542.75,
+      "text": "Okay. All right. All right. And then are you otherwise healthy or do you have any longstanding medical conditions?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 542.75,
+      "end": 545.75,
+      "text": "I'm healthy.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 545.75,
+      "end": 547.75,
+      "text": "You're healthy. Okay.",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.117
+    },
+    {
+      "start": 547.75,
+      "end": 552.75,
+      "text": "And then have you had any hospitalizations or surgeries in the past?",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 552.75,
+      "end": 562.91,
+      "text": "I had a surgery for, a C-section for my son, but that's it.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 562.91,
+      "end": 568.39,
+      "text": "Okay. Okay. And how long ago was that?",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 568.39,
+      "end": 574.06,
+      "text": "That was about 17 years ago.",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 574.06,
+      "end": 577.06,
+      "text": "Okay. And was that an emergency C-section?",
+      "avg_logprob": -0.08,
+      "no_speech_prob": 0.096
+    },
+    {
+      "start": 577.06,
+      "end": 579.61,
+      "text": "No, it was not.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 579.61,
+      "end": 583.83,
+      "text": "Okay. And then are you on any medications?",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 583.83,
+      "end": 590.98,
+      "text": "No, I've just been taking Tylenol and Advil for the pain.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 590.98,
+      "end": 596.98,
+      "text": "Okay. All right. Immunizations-wise, are you up to date?",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 596.98,
+      "end": 599.53,
+      "text": "I am, yes.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 599.53,
+      "end": 603.01,
+      "text": "Okay. Do you have any allergies?",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 603.01,
+      "end": 605.23,
+      "text": "No allergies.",
+      "avg_logprob": -0.068,
+      "no_speech_prob": 0.042
+    },
+    {
+      "start": 605.23,
+      "end": 615.34,
+      "text": "Okay. Family history of any skeletal or muscular issues?",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 615.34,
+      "end": 619.34,
+      "text": "No, nothing like that in the family.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 619.34,
+      "end": 622.92,
+      "text": "Okay. Neurological issues in the family?",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 622.92,
+      "end": 626.92,
+      "text": "No neurological issues in the family.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 626.92,
+      "end": 630.72,
+      "text": "Okay. How about autoimmune conditions?",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 630.72,
+      "end": 632.72,
+      "text": "No, nothing like that.",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 632.72,
+      "end": 637.97,
+      "text": "Okay. And then do you smoke?",
+      "avg_logprob": -0.083,
+      "no_speech_prob": 0.049
+    },
+    {
+      "start": 637.97,
+      "end": 639.97,
+      "text": "No, I haven't smoked before.",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 639.97,
+      "end": 643.97,
+      "text": "Okay. Do you do marijuana?",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 643.97,
+      "end": 646.8,
+      "text": "No, I don't use that.",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 646.8,
+      "end": 650.47,
+      "text": "Okay. Alcohol?",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 650.47,
+      "end": 657.02,
+      "text": "Yeah, I'll have a glass of wine every once in a while, but maybe just one a week.",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 657.02,
+      "end": 663.02,
+      "text": "Okay. And have you been around sick contacts recently?",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 663.02,
+      "end": 667.94,
+      "text": "No, I haven't been around anybody who's been sick.",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 667.94,
+      "end": 669.94,
+      "text": "Okay. Any recent travel?",
+      "avg_logprob": -0.067,
+      "no_speech_prob": 0.027
+    },
+    {
+      "start": 669.94,
+      "end": 672.52,
+      "text": "Nope, I've been at home.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 672.52,
+      "end": 678.52,
+      "text": "Okay. I think those are all the questions that I had for you.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 678.52,
+      "end": 681.52,
+      "text": "Did you have any questions of your own for myself?",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 681.52,
+      "end": 687.38,
+      "text": "No, I was just wondering what this pain could be in my elbow.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 687.38,
+      "end": 698.06,
+      "text": "Yeah, so right now it seems like you may have a case of something called lateral epicondylitis.",
+      "avg_logprob": -0.1,
+      "no_speech_prob": 0.025
+    },
+    {
+      "start": 698.06,
+      "end": 703.28,
+      "text": "So it's also known as tennis elbow.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 703.28,
+      "end": 708.76,
+      "text": "And there are a lot of things that could kind of predispose you to this.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 708.76,
+      "end": 714.79,
+      "text": "So it could be like a repetitive strain at work",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 714.79,
+      "end": 722.55,
+      "text": "and like continuous contraction of your wrist extensor muscle group there.",
+      "avg_logprob": -0.148,
+      "no_speech_prob": 0.069
+    },
+    {
+      "start": 723.55,
+      "end": 733.16,
+      "text": "So for this, we basically recommend a couple of things to manage the pain.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.501
+    },
+    {
+      "start": 733.16,
+      "end": 739.45,
+      "text": "But first, in terms of imaging, I don't think it is necessary",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.501
+    },
+    {
+      "start": 739.45,
+      "end": 742.45,
+      "text": "because it doesn't seem like there was any trauma",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.501
+    },
+    {
+      "start": 742.45,
+      "end": 745.45,
+      "text": "and I'm not too worried about any fractures.",
+      "avg_logprob": -0.086,
+      "no_speech_prob": 0.501
+    },
+    {
+      "start": 746.48,
+      "end": 755.44,
+      "text": "So to help you treat this, we recommend some activity modifications.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 755.44,
+      "end": 759.44,
+      "text": "So at work, not doing things that are too repetitive,",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 759.44,
+      "end": 765.44,
+      "text": "especially if it's using those extensor forearm muscles.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 765.44,
+      "end": 769.44,
+      "text": "And then you can use a compression sleeve as well.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 769.44,
+      "end": 773.44,
+      "text": "Continue taking Tylenol or NSAIDs for the pain.",
+      "avg_logprob": -0.065,
+      "no_speech_prob": 0.012
+    },
+    {
+      "start": 773.44,
+      "end": 783.47,
+      "text": "And really important is physical therapy to increase mobility and strength in that arm.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 783.47,
+      "end": 793.02,
+      "text": "And as well you can apply things like ice to it for the pain and swelling if you see any.",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.019
+    },
+    {
+      "start": 794.27,
+      "end": 804.59,
+      "text": "Yeah, so it should resolve in about six months to two years at most.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 804.59,
+      "end": 813.04,
+      "text": "But normally it does go away in a couple of months with some physical therapy",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 813.04,
+      "end": 817.04,
+      "text": "and the compression and splints if you choose to do that.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 817.04,
+      "end": 819.62,
+      "text": "How does that sound?",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 819.62,
+      "end": 822.62,
+      "text": "Yeah, that sounds good. Thank you.",
+      "avg_logprob": -0.107,
+      "no_speech_prob": 0.048
+    },
+    {
+      "start": 822.62,
+      "end": 824.62,
+      "text": "Yeah, no worries.",
+      "avg_logprob": -0.075,
+      "no_speech_prob": 0.074
+    }
+  ],
+  "low_confidence_count": 0
+}
